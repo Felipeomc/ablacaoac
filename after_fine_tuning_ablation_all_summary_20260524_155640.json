@@ -1,0 +1,494 @@
+{
+  "P1": {
+    "projeto": "Manutenção de Portal Corporativo .NET",
+    "analise": {
+      "AT+AC": {
+        "AE_real": {
+          "mean": 0.724074,
+          "std": 0.002898,
+          "min": 0.720899,
+          "max": 0.72619
+        },
+        "AT_cont": {
+          "mean": 0.844445,
+          "std": 0.017388,
+          "min": 0.825397,
+          "max": 0.857143
+        },
+        "AC_cont": {
+          "mean": 0.7,
+          "std": 0.0,
+          "min": 0.7,
+          "max": 0.7
+        },
+        "gens_executed": {
+          "mean": 15.4,
+          "std": 2.073644,
+          "min": 12,
+          "max": 17
+        }
+      },
+      "AT-only": {
+        "AE_real": {
+          "mean": 0.675132,
+          "std": 0.111235,
+          "min": 0.47619,
+          "max": 0.72619
+        },
+        "AT_cont": {
+          "mean": 0.850794,
+          "std": 0.014197,
+          "min": 0.825397,
+          "max": 0.857143
+        },
+        "AC_cont": {
+          "mean": 0.64,
+          "std": 0.134164,
+          "min": 0.4,
+          "max": 0.7
+        },
+        "gens_executed": {
+          "mean": 14.4,
+          "std": 3.209361,
+          "min": 10,
+          "max": 17
+        }
+      },
+      "delta_pareado (AT+AC minus AT-only)": {
+        "AE_real": {
+          "mean": 0.048942,
+          "std": 0.109437,
+          "min": 0.0,
+          "max": 0.244709
+        },
+        "AC_cont": {
+          "mean": 0.06,
+          "std": 0.134164,
+          "min": 0.0,
+          "max": 0.3
+        },
+        "AT_cont": {
+          "mean": -0.006349,
+          "std": 0.014197,
+          "min": -0.031746,
+          "max": 0.0
+        }
+      },
+      "equipes_iguais": {
+        "n": 4,
+        "total": 5,
+        "pct": 80.0
+      }
+    }
+  },
+  "P2": {
+    "projeto": "App Mobile Híbrido com Painel Web",
+    "analise": {
+      "AT+AC": {
+        "AE_real": {
+          "mean": 0.66672,
+          "std": 0.002484,
+          "min": 0.665609,
+          "max": 0.671164
+        },
+        "AT_cont": {
+          "mean": 0.65873,
+          "std": 0.0,
+          "min": 0.65873,
+          "max": 0.65873
+        },
+        "AC_cont": {
+          "mean": 0.706667,
+          "std": 0.014907,
+          "min": 0.7,
+          "max": 0.733333
+        },
+        "gens_executed": {
+          "mean": 19.8,
+          "std": 7.463243,
+          "min": 11,
+          "max": 31
+        }
+      },
+      "AT-only": {
+        "AE_real": {
+          "mean": 0.638889,
+          "std": 0.062899,
+          "min": 0.526455,
+          "max": 0.671164
+        },
+        "AT_cont": {
+          "mean": 0.65873,
+          "std": 0.0,
+          "min": 0.65873,
+          "max": 0.65873
+        },
+        "AC_cont": {
+          "mean": 0.666667,
+          "std": 0.094281,
+          "min": 0.5,
+          "max": 0.733333
+        },
+        "gens_executed": {
+          "mean": 20.2,
+          "std": 6.906519,
+          "min": 13,
+          "max": 31
+        }
+      },
+      "delta_pareado (AT+AC minus AT-only)": {
+        "AE_real": {
+          "mean": 0.027831,
+          "std": 0.062232,
+          "min": 0.0,
+          "max": 0.139154
+        },
+        "AC_cont": {
+          "mean": 0.04,
+          "std": 0.089443,
+          "min": 0.0,
+          "max": 0.2
+        },
+        "AT_cont": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "equipes_iguais": {
+        "n": 4,
+        "total": 5,
+        "pct": 80.0
+      }
+    }
+  },
+  "P3": {
+    "projeto": "Plataforma IoT de Sensoriamento em Nuvem",
+    "analise": {
+      "AT+AC": {
+        "AE_real": {
+          "mean": 0.567161,
+          "std": 0.036315,
+          "min": 0.502646,
+          "max": 0.588624
+        },
+        "AT_cont": {
+          "mean": 0.600529,
+          "std": 0.067519,
+          "min": 0.515873,
+          "max": 0.698413
+        },
+        "AC_cont": {
+          "mean": 0.566667,
+          "std": 0.040825,
+          "min": 0.5,
+          "max": 0.6
+        },
+        "gens_executed": {
+          "mean": 22,
+          "std": 8.215838,
+          "min": 15,
+          "max": 36
+        }
+      },
+      "AT-only": {
+        "AE_real": {
+          "mean": 0.526834,
+          "std": 0.0881,
+          "min": 0.382275,
+          "max": 0.588624
+        },
+        "AT_cont": {
+          "mean": 0.576455,
+          "std": 0.093009,
+          "min": 0.460318,
+          "max": 0.698413
+        },
+        "AC_cont": {
+          "mean": 0.52,
+          "std": 0.093095,
+          "min": 0.366667,
+          "max": 0.6
+        },
+        "gens_executed": {
+          "mean": 21.8,
+          "std": 8.438009,
+          "min": 14,
+          "max": 36
+        }
+      },
+      "delta_pareado (AT+AC minus AT-only)": {
+        "AE_real": {
+          "mean": 0.040326,
+          "std": 0.090173,
+          "min": 0.0,
+          "max": 0.201632
+        },
+        "AC_cont": {
+          "mean": 0.046667,
+          "std": 0.10435,
+          "min": 0.0,
+          "max": 0.233333
+        },
+        "AT_cont": {
+          "mean": 0.024074,
+          "std": 0.053831,
+          "min": 0.0,
+          "max": 0.12037
+        }
+      },
+      "equipes_iguais": {
+        "n": 4,
+        "total": 5,
+        "pct": 80.0
+      }
+    }
+  },
+  "P4": {
+    "projeto": "SaaS Web de Relatórios Analíticos",
+    "analise": {
+      "AT+AC": {
+        "AE_real": {
+          "mean": 0.742592,
+          "std": 0.015215,
+          "min": 0.731481,
+          "max": 0.759259
+        },
+        "AT_cont": {
+          "mean": 0.888889,
+          "std": 0.0,
+          "min": 0.888889,
+          "max": 0.888889
+        },
+        "AC_cont": {
+          "mean": 0.713333,
+          "std": 0.018257,
+          "min": 0.7,
+          "max": 0.733333
+        },
+        "gens_executed": {
+          "mean": 16.6,
+          "std": 2.792848,
+          "min": 14,
+          "max": 20
+        }
+      },
+      "AT-only": {
+        "AE_real": {
+          "mean": 0.687037,
+          "std": 0.131174,
+          "min": 0.453704,
+          "max": 0.759259
+        },
+        "AT_cont": {
+          "mean": 0.888889,
+          "std": 0.0,
+          "min": 0.888889,
+          "max": 0.888889
+        },
+        "AC_cont": {
+          "mean": 0.646667,
+          "std": 0.157409,
+          "min": 0.366667,
+          "max": 0.733333
+        },
+        "gens_executed": {
+          "mean": 16,
+          "std": 3.674235,
+          "min": 11,
+          "max": 20
+        }
+      },
+      "delta_pareado (AT+AC minus AT-only)": {
+        "AE_real": {
+          "mean": 0.055555,
+          "std": 0.124226,
+          "min": 0.0,
+          "max": 0.277777
+        },
+        "AC_cont": {
+          "mean": 0.066667,
+          "std": 0.149071,
+          "min": 0.0,
+          "max": 0.333333
+        },
+        "AT_cont": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "equipes_iguais": {
+        "n": 4,
+        "total": 5,
+        "pct": 80.0
+      }
+    }
+  },
+  "P5": {
+    "projeto": "Plataforma Crítica Web+Cloud",
+    "analise": {
+      "AT+AC": {
+        "AE_real": {
+          "mean": 0.515917,
+          "std": 0.02662,
+          "min": 0.468298,
+          "max": 0.527822
+        },
+        "AT_cont": {
+          "mean": 0.479101,
+          "std": 0.031944,
+          "min": 0.421958,
+          "max": 0.493387
+        },
+        "AC_cont": {
+          "mean": 0.7,
+          "std": 0.0,
+          "min": 0.7,
+          "max": 0.7
+        },
+        "gens_executed": {
+          "mean": 18.4,
+          "std": 3.911521,
+          "min": 14,
+          "max": 23
+        }
+      },
+      "AT-only": {
+        "AE_real": {
+          "mean": 0.509251,
+          "std": 0.027063,
+          "min": 0.468298,
+          "max": 0.527822
+        },
+        "AT_cont": {
+          "mean": 0.479101,
+          "std": 0.031944,
+          "min": 0.421958,
+          "max": 0.493387
+        },
+        "AC_cont": {
+          "mean": 0.66,
+          "std": 0.089443,
+          "min": 0.5,
+          "max": 0.7
+        },
+        "gens_executed": {
+          "mean": 19,
+          "std": 3.674235,
+          "min": 14,
+          "max": 23
+        }
+      },
+      "delta_pareado (AT+AC minus AT-only)": {
+        "AE_real": {
+          "mean": 0.006667,
+          "std": 0.014907,
+          "min": 0.0,
+          "max": 0.033333
+        },
+        "AC_cont": {
+          "mean": 0.04,
+          "std": 0.089443,
+          "min": 0.0,
+          "max": 0.2
+        },
+        "AT_cont": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "equipes_iguais": {
+        "n": 4,
+        "total": 5,
+        "pct": 80.0
+      }
+    }
+  },
+  "P6": {
+    "projeto": "Plataforma Crítica de Hardware Embarcado",
+    "analise": {
+      "AT+AC": {
+        "AE_real": {
+          "mean": 0.328095,
+          "std": 0.012656,
+          "min": 0.318254,
+          "max": 0.35
+        },
+        "AT_cont": {
+          "mean": 0.285714,
+          "std": 0.02916,
+          "min": 0.261905,
+          "max": 0.333333
+        },
+        "AC_cont": {
+          "mean": 0.54,
+          "std": 0.079582,
+          "min": 0.433333,
+          "max": 0.633333
+        },
+        "gens_executed": {
+          "mean": 27.6,
+          "std": 10.334409,
+          "min": 15,
+          "max": 41
+        }
+      },
+      "AT-only": {
+        "AE_real": {
+          "mean": 0.325873,
+          "std": 0.013822,
+          "min": 0.315873,
+          "max": 0.35
+        },
+        "AT_cont": {
+          "mean": 0.285714,
+          "std": 0.02916,
+          "min": 0.261905,
+          "max": 0.333333
+        },
+        "AC_cont": {
+          "mean": 0.526667,
+          "std": 0.086281,
+          "min": 0.433333,
+          "max": 0.633333
+        },
+        "gens_executed": {
+          "mean": 27,
+          "std": 10.747093,
+          "min": 15,
+          "max": 41
+        }
+      },
+      "delta_pareado (AT+AC minus AT-only)": {
+        "AE_real": {
+          "mean": 0.002222,
+          "std": 0.004969,
+          "min": 0.0,
+          "max": 0.011111
+        },
+        "AC_cont": {
+          "mean": 0.013333,
+          "std": 0.029814,
+          "min": 0.0,
+          "max": 0.066666
+        },
+        "AT_cont": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "equipes_iguais": {
+        "n": 4,
+        "total": 5,
+        "pct": 80.0
+      }
+    }
+  }
+}

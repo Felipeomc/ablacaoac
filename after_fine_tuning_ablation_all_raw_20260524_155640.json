@@ -1,0 +1,1058 @@
+{
+  "P1": {
+    "AT+AC": [
+      {
+        "label": "AT+AC",
+        "seed": 42,
+        "fitness_ga": 0.720899,
+        "AE_atac_real": 0.720899,
+        "AT_cont": 0.825397,
+        "AC_cont": 0.7,
+        "gens_executed": 15,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          335,
+          561,
+          7
+        ],
+        "duration_sec": 15.097
+      },
+      {
+        "label": "AT+AC",
+        "seed": 123,
+        "fitness_ga": 0.720899,
+        "AE_atac_real": 0.720899,
+        "AT_cont": 0.825397,
+        "AC_cont": 0.7,
+        "gens_executed": 12,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          327,
+          137,
+          543
+        ],
+        "duration_sec": 39.184
+      },
+      {
+        "label": "AT+AC",
+        "seed": 777,
+        "fitness_ga": 0.72619,
+        "AE_atac_real": 0.72619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.7,
+        "gens_executed": 17,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          137,
+          93,
+          7,
+          560
+        ],
+        "duration_sec": 19.651
+      },
+      {
+        "label": "AT+AC",
+        "seed": 2024,
+        "fitness_ga": 0.72619,
+        "AE_atac_real": 0.72619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.7,
+        "gens_executed": 17,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          225,
+          500,
+          93,
+          335
+        ],
+        "duration_sec": 39.415
+      },
+      {
+        "label": "AT+AC",
+        "seed": 31415,
+        "fitness_ga": 0.72619,
+        "AE_atac_real": 0.72619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.7,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          137,
+          508,
+          14
+        ],
+        "duration_sec": 21.618
+      }
+    ],
+    "AT-only": [
+      {
+        "label": "AT-only",
+        "seed": 42,
+        "fitness_ga": 0.857143,
+        "AE_atac_real": 0.47619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.4,
+        "gens_executed": 10,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          573,
+          335,
+          305,
+          138
+        ],
+        "duration_sec": 19.16
+      },
+      {
+        "label": "AT-only",
+        "seed": 123,
+        "fitness_ga": 0.720899,
+        "AE_atac_real": 0.720899,
+        "AT_cont": 0.825397,
+        "AC_cont": 0.7,
+        "gens_executed": 12,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          327,
+          137,
+          543
+        ],
+        "duration_sec": 23.364
+      },
+      {
+        "label": "AT-only",
+        "seed": 777,
+        "fitness_ga": 0.72619,
+        "AE_atac_real": 0.72619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.7,
+        "gens_executed": 17,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          137,
+          93,
+          7,
+          560
+        ],
+        "duration_sec": 20.525
+      },
+      {
+        "label": "AT-only",
+        "seed": 2024,
+        "fitness_ga": 0.72619,
+        "AE_atac_real": 0.72619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.7,
+        "gens_executed": 17,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          225,
+          500,
+          93,
+          335
+        ],
+        "duration_sec": 16.801
+      },
+      {
+        "label": "AT-only",
+        "seed": 31415,
+        "fitness_ga": 0.72619,
+        "AE_atac_real": 0.72619,
+        "AT_cont": 0.857143,
+        "AC_cont": 0.7,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          137,
+          508,
+          14
+        ],
+        "duration_sec": 42.156
+      }
+    ]
+  },
+  "P2": {
+    "AT+AC": [
+      {
+        "label": "AT+AC",
+        "seed": 42,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 11,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          5,
+          260,
+          498,
+          335
+        ],
+        "duration_sec": 22.171
+      },
+      {
+        "label": "AT+AC",
+        "seed": 123,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          142,
+          563,
+          491
+        ],
+        "duration_sec": 21.143
+      },
+      {
+        "label": "AT+AC",
+        "seed": 777,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 31,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          260,
+          36,
+          563,
+          93
+        ],
+        "duration_sec": 32.17
+      },
+      {
+        "label": "AT+AC",
+        "seed": 2024,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          142,
+          394,
+          563
+        ],
+        "duration_sec": 25.058
+      },
+      {
+        "label": "AT+AC",
+        "seed": 31415,
+        "fitness_ga": 0.671164,
+        "AE_atac_real": 0.671164,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.733333,
+        "gens_executed": 22,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          194,
+          394,
+          5
+        ],
+        "duration_sec": 27.143
+      }
+    ],
+    "AT-only": [
+      {
+        "label": "AT-only",
+        "seed": 42,
+        "fitness_ga": 0.65873,
+        "AE_atac_real": 0.526455,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.5,
+        "gens_executed": 13,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          446,
+          559,
+          363,
+          335
+        ],
+        "duration_sec": 32.724
+      },
+      {
+        "label": "AT-only",
+        "seed": 123,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          142,
+          563,
+          491
+        ],
+        "duration_sec": 22.83
+      },
+      {
+        "label": "AT-only",
+        "seed": 777,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 31,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          260,
+          36,
+          563,
+          93
+        ],
+        "duration_sec": 49.75
+      },
+      {
+        "label": "AT-only",
+        "seed": 2024,
+        "fitness_ga": 0.665609,
+        "AE_atac_real": 0.665609,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.7,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          142,
+          394,
+          563
+        ],
+        "duration_sec": 14.884
+      },
+      {
+        "label": "AT-only",
+        "seed": 31415,
+        "fitness_ga": 0.671164,
+        "AE_atac_real": 0.671164,
+        "AT_cont": 0.65873,
+        "AC_cont": 0.733333,
+        "gens_executed": 22,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          194,
+          394,
+          5
+        ],
+        "duration_sec": 13.023
+      }
+    ]
+  },
+  "P3": {
+    "AT+AC": [
+      {
+        "label": "AT+AC",
+        "seed": 42,
+        "fitness_ga": 0.583907,
+        "AE_atac_real": 0.583907,
+        "AT_cont": 0.580688,
+        "AC_cont": 0.6,
+        "gens_executed": 15,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          181,
+          482,
+          65,
+          14
+        ],
+        "duration_sec": 8.491
+      },
+      {
+        "label": "AT+AC",
+        "seed": 123,
+        "fitness_ga": 0.588624,
+        "AE_atac_real": 0.588624,
+        "AT_cont": 0.698413,
+        "AC_cont": 0.566667,
+        "gens_executed": 36,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          71,
+          574,
+          181,
+          65
+        ],
+        "duration_sec": 18.707
+      },
+      {
+        "label": "AT+AC",
+        "seed": 777,
+        "fitness_ga": 0.502646,
+        "AE_atac_real": 0.502646,
+        "AT_cont": 0.515873,
+        "AC_cont": 0.5,
+        "gens_executed": 18,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          336,
+          71,
+          438,
+          168
+        ],
+        "duration_sec": 16.797
+      },
+      {
+        "label": "AT+AC",
+        "seed": 2024,
+        "fitness_ga": 0.57672,
+        "AE_atac_real": 0.57672,
+        "AT_cont": 0.626984,
+        "AC_cont": 0.566667,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          181,
+          516,
+          300,
+          65
+        ],
+        "duration_sec": 33.806
+      },
+      {
+        "label": "AT+AC",
+        "seed": 31415,
+        "fitness_ga": 0.583907,
+        "AE_atac_real": 0.583907,
+        "AT_cont": 0.580688,
+        "AC_cont": 0.6,
+        "gens_executed": 22,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          14,
+          181,
+          574,
+          65
+        ],
+        "duration_sec": 20.673
+      }
+    ],
+    "AT-only": [
+      {
+        "label": "AT-only",
+        "seed": 42,
+        "fitness_ga": 0.460318,
+        "AE_atac_real": 0.382275,
+        "AT_cont": 0.460318,
+        "AC_cont": 0.366667,
+        "gens_executed": 14,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          391,
+          8,
+          438,
+          71
+        ],
+        "duration_sec": 19.318
+      },
+      {
+        "label": "AT-only",
+        "seed": 123,
+        "fitness_ga": 0.588624,
+        "AE_atac_real": 0.588624,
+        "AT_cont": 0.698413,
+        "AC_cont": 0.566667,
+        "gens_executed": 36,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          71,
+          574,
+          181,
+          65
+        ],
+        "duration_sec": 71.552
+      },
+      {
+        "label": "AT-only",
+        "seed": 777,
+        "fitness_ga": 0.502646,
+        "AE_atac_real": 0.502646,
+        "AT_cont": 0.515873,
+        "AC_cont": 0.5,
+        "gens_executed": 18,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          336,
+          71,
+          438,
+          168
+        ],
+        "duration_sec": 48.278
+      },
+      {
+        "label": "AT-only",
+        "seed": 2024,
+        "fitness_ga": 0.57672,
+        "AE_atac_real": 0.57672,
+        "AT_cont": 0.626984,
+        "AC_cont": 0.566667,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          181,
+          516,
+          300,
+          65
+        ],
+        "duration_sec": 37.634
+      },
+      {
+        "label": "AT-only",
+        "seed": 31415,
+        "fitness_ga": 0.583907,
+        "AE_atac_real": 0.583907,
+        "AT_cont": 0.580688,
+        "AC_cont": 0.6,
+        "gens_executed": 22,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          14,
+          181,
+          574,
+          65
+        ],
+        "duration_sec": 81.578
+      }
+    ]
+  },
+  "P4": {
+    "AT+AC": [
+      {
+        "label": "AT+AC",
+        "seed": 42,
+        "fitness_ga": 0.731481,
+        "AE_atac_real": 0.731481,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.7,
+        "gens_executed": 14,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          316,
+          399,
+          583,
+          369
+        ],
+        "duration_sec": 37.65
+      },
+      {
+        "label": "AT+AC",
+        "seed": 123,
+        "fitness_ga": 0.759259,
+        "AE_atac_real": 0.759259,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.733333,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          290,
+          327,
+          3,
+          291
+        ],
+        "duration_sec": 14.657
+      },
+      {
+        "label": "AT+AC",
+        "seed": 777,
+        "fitness_ga": 0.731481,
+        "AE_atac_real": 0.731481,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.7,
+        "gens_executed": 20,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          193,
+          291,
+          316,
+          138
+        ],
+        "duration_sec": 13.081
+      },
+      {
+        "label": "AT+AC",
+        "seed": 2024,
+        "fitness_ga": 0.731481,
+        "AE_atac_real": 0.731481,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.7,
+        "gens_executed": 14,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          411,
+          399,
+          225,
+          71
+        ],
+        "duration_sec": 10.564
+      },
+      {
+        "label": "AT+AC",
+        "seed": 31415,
+        "fitness_ga": 0.759259,
+        "AE_atac_real": 0.759259,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.733333,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          3,
+          327,
+          29
+        ],
+        "duration_sec": 12.449
+      }
+    ],
+    "AT-only": [
+      {
+        "label": "AT-only",
+        "seed": 42,
+        "fitness_ga": 0.888889,
+        "AE_atac_real": 0.453704,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.366667,
+        "gens_executed": 11,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          316,
+          27,
+          522,
+          365
+        ],
+        "duration_sec": 8.955
+      },
+      {
+        "label": "AT-only",
+        "seed": 123,
+        "fitness_ga": 0.759259,
+        "AE_atac_real": 0.759259,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.733333,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          290,
+          327,
+          3,
+          291
+        ],
+        "duration_sec": 12.976
+      },
+      {
+        "label": "AT-only",
+        "seed": 777,
+        "fitness_ga": 0.731481,
+        "AE_atac_real": 0.731481,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.7,
+        "gens_executed": 20,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          193,
+          291,
+          316,
+          138
+        ],
+        "duration_sec": 18.023
+      },
+      {
+        "label": "AT-only",
+        "seed": 2024,
+        "fitness_ga": 0.731481,
+        "AE_atac_real": 0.731481,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.7,
+        "gens_executed": 14,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          411,
+          399,
+          225,
+          71
+        ],
+        "duration_sec": 13.666
+      },
+      {
+        "label": "AT-only",
+        "seed": 31415,
+        "fitness_ga": 0.759259,
+        "AE_atac_real": 0.759259,
+        "AT_cont": 0.888889,
+        "AC_cont": 0.733333,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          3,
+          327,
+          29
+        ],
+        "duration_sec": 17.261
+      }
+    ]
+  },
+  "P5": {
+    "AT+AC": [
+      {
+        "label": "AT+AC",
+        "seed": 42,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 16,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          228,
+          270,
+          369,
+          335
+        ],
+        "duration_sec": 15.309
+      },
+      {
+        "label": "AT+AC",
+        "seed": 123,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 22,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          317,
+          574,
+          103
+        ],
+        "duration_sec": 16.469
+      },
+      {
+        "label": "AT+AC",
+        "seed": 777,
+        "fitness_ga": 0.468298,
+        "AE_atac_real": 0.468298,
+        "AT_cont": 0.421958,
+        "AC_cont": 0.7,
+        "gens_executed": 17,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          500,
+          398,
+          317
+        ],
+        "duration_sec": 12.832
+      },
+      {
+        "label": "AT+AC",
+        "seed": 2024,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 14,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          438,
+          138,
+          103,
+          335
+        ],
+        "duration_sec": 10.792
+      },
+      {
+        "label": "AT+AC",
+        "seed": 31415,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 23,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          468,
+          369,
+          270,
+          335
+        ],
+        "duration_sec": 19.042
+      }
+    ],
+    "AT-only": [
+      {
+        "label": "AT-only",
+        "seed": 42,
+        "fitness_ga": 0.493387,
+        "AE_atac_real": 0.494489,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.5,
+        "gens_executed": 19,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          228,
+          335,
+          270,
+          526
+        ],
+        "duration_sec": 17.949
+      },
+      {
+        "label": "AT-only",
+        "seed": 123,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 22,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          317,
+          574,
+          103
+        ],
+        "duration_sec": 19.86
+      },
+      {
+        "label": "AT-only",
+        "seed": 777,
+        "fitness_ga": 0.468298,
+        "AE_atac_real": 0.468298,
+        "AT_cont": 0.421958,
+        "AC_cont": 0.7,
+        "gens_executed": 17,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          291,
+          500,
+          398,
+          317
+        ],
+        "duration_sec": 17.459
+      },
+      {
+        "label": "AT-only",
+        "seed": 2024,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 14,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          438,
+          138,
+          103,
+          335
+        ],
+        "duration_sec": 13.443
+      },
+      {
+        "label": "AT-only",
+        "seed": 31415,
+        "fitness_ga": 0.527822,
+        "AE_atac_real": 0.527822,
+        "AT_cont": 0.493387,
+        "AC_cont": 0.7,
+        "gens_executed": 23,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          468,
+          369,
+          270,
+          335
+        ],
+        "duration_sec": 15.64
+      }
+    ]
+  },
+  "P6": {
+    "AT+AC": [
+      {
+        "label": "AT+AC",
+        "seed": 42,
+        "fitness_ga": 0.326984,
+        "AE_atac_real": 0.326984,
+        "AT_cont": 0.285714,
+        "AC_cont": 0.533333,
+        "gens_executed": 23,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          482,
+          242,
+          65,
+          71
+        ],
+        "duration_sec": 17.967
+      },
+      {
+        "label": "AT+AC",
+        "seed": 123,
+        "fitness_ga": 0.32381,
+        "AE_atac_real": 0.32381,
+        "AT_cont": 0.261905,
+        "AC_cont": 0.633333,
+        "gens_executed": 41,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          482,
+          3,
+          193,
+          242
+        ],
+        "duration_sec": 34.519
+      },
+      {
+        "label": "AT+AC",
+        "seed": 777,
+        "fitness_ga": 0.321429,
+        "AE_atac_real": 0.321429,
+        "AT_cont": 0.285714,
+        "AC_cont": 0.5,
+        "gens_executed": 15,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          71,
+          65,
+          242,
+          500
+        ],
+        "duration_sec": 14.749
+      },
+      {
+        "label": "AT+AC",
+        "seed": 2024,
+        "fitness_ga": 0.318254,
+        "AE_atac_real": 0.318254,
+        "AT_cont": 0.261905,
+        "AC_cont": 0.6,
+        "gens_executed": 24,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          193,
+          242,
+          543,
+          324
+        ],
+        "duration_sec": 21.722
+      },
+      {
+        "label": "AT+AC",
+        "seed": 31415,
+        "fitness_ga": 0.35,
+        "AE_atac_real": 0.35,
+        "AT_cont": 0.333333,
+        "AC_cont": 0.433333,
+        "gens_executed": 35,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          242,
+          508,
+          193
+        ],
+        "duration_sec": 24.834
+      }
+    ],
+    "AT-only": [
+      {
+        "label": "AT-only",
+        "seed": 42,
+        "fitness_ga": 0.285714,
+        "AE_atac_real": 0.315873,
+        "AT_cont": 0.285714,
+        "AC_cont": 0.466667,
+        "gens_executed": 20,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          71,
+          242,
+          508,
+          27
+        ],
+        "duration_sec": 13.148
+      },
+      {
+        "label": "AT-only",
+        "seed": 123,
+        "fitness_ga": 0.32381,
+        "AE_atac_real": 0.32381,
+        "AT_cont": 0.261905,
+        "AC_cont": 0.633333,
+        "gens_executed": 41,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          482,
+          3,
+          193,
+          242
+        ],
+        "duration_sec": 27.743
+      },
+      {
+        "label": "AT-only",
+        "seed": 777,
+        "fitness_ga": 0.321429,
+        "AE_atac_real": 0.321429,
+        "AT_cont": 0.285714,
+        "AC_cont": 0.5,
+        "gens_executed": 15,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          71,
+          65,
+          242,
+          500
+        ],
+        "duration_sec": 14.414
+      },
+      {
+        "label": "AT-only",
+        "seed": 2024,
+        "fitness_ga": 0.318254,
+        "AE_atac_real": 0.318254,
+        "AT_cont": 0.261905,
+        "AC_cont": 0.6,
+        "gens_executed": 24,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          193,
+          242,
+          543,
+          324
+        ],
+        "duration_sec": 21.476
+      },
+      {
+        "label": "AT-only",
+        "seed": 31415,
+        "fitness_ga": 0.35,
+        "AE_atac_real": 0.35,
+        "AT_cont": 0.333333,
+        "AC_cont": 0.433333,
+        "gens_executed": 35,
+        "stop_reason": "stable_gens_no_improve",
+        "best_team": [
+          335,
+          242,
+          508,
+          193
+        ],
+        "duration_sec": 29.954
+      }
+    ]
+  }
+}
